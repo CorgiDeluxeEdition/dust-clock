@@ -12,7 +12,7 @@ Last updated 2026-12-22
 
 Dust Clock keeps your room names, jobs, how often each job comes round, when you last marked it done, your reminder time and your appearance choice. It uses them to draw the dust on your floor plan. They are stored on your device. The developer does not receive them, and the app has no account, analytics or advertising.
 
-The Home Screen widget reads a smaller copy that stays on the device: up to eight rooms with their names, how often their jobs come round and when they were last done. Job names are left out of that copy. Widgets can be seen by anyone looking at your screen.
+The Home Screen widget reads a smaller copy that stays on the device: up to eight rooms with their names, how often their jobs come round and when they were last done. The names of all your rooms are in it too, so Siri and Shortcuts can find a room. Job names are left out of that copy. A tap on the widget, or a room you tell Siri about, leaves a small note of the room and the time on your device until the app has taken it in. Widgets can be seen by anyone looking at your screen.
 
 Reminders are off until you switch them on in Settings. Only then does the app ask to send notifications. They are made on your device and can show a room name on the Lock Screen. You can switch them off in the app or in iOS Settings.
 
